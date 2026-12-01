@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7B2CBF,50:9D4EDD,100:39D353&height=230&section=header&text=Olmo%20%F0%9F%A6%9D&fontSize=52&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=DAW%20Student%20%7C%20Future%20Game%20Developer&descSize=20&descAlignY=58" width="100%" alt="Banner Olmo"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7B2CBF,50:9D4EDD,100:39D353&height=220&section=header&text=Olmo&fontSize=52&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=DAW%20Student%20%7C%20Web%20Application%20Development&descSize=20&descAlignY=58" width="100%" alt="Olmo banner"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=9D4EDD&center=true&vCenter=true&width=700&lines=Hola%2C+soy+Olmo+%F0%9F%91%8B;Hi%2C+I'm+Olmo+%F0%9F%91%8B;Estudiante+de+DAW+%7C+DAW+Student;Apasionado+por+el+desarrollo+de+videojuegos;Passionate+about+game+development+%F0%9F%8E%AE;Siempre+aprendiendo+%7C+Always+learning+%F0%9F%9A%80" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=9D4EDD&center=true&vCenter=true&width=720&lines=Hola%2C+soy+Olmo;Hi%2C+I'm+Olmo;Estudiante+de+Desarrollo+de+Aplicaciones+Web;Web+Application+Development+Student;Interesado+en+el+desarrollo+de+software+y+videojuegos;Interested+in+software+and+game+development" alt="Typing introduction" />
 
 <br/>
 
@@ -17,30 +17,30 @@
 
 ---
 
-## 🦝 Sobre mí | About Me
+## Sobre mí | About Me
 
 <table>
 <tr>
-<td width="55%" valign="top">
+<td width="50%" valign="top">
 
-### 🇪🇸 Español
+### Español
 
-- 🎓 Soy **Olmo** (Juan Manuel Olmo Lobo), estudiante de **Desarrollo de Aplicaciones Web (DAW)**.
-- 🎮 Me apasiona el **desarrollo de videojuegos** y quiero orientar mi futuro profesional hacia ese camino.
-- 💻 Trabajo principalmente con **Java, JavaScript, PHP, HTML y CSS**, y sigo aprendiendo nuevas tecnologías.
-- 🌱 Actualmente estoy mejorando mis habilidades como desarrollador y también mi **inglés**, que todavía estoy aprendiendo.
-- 🦝 Mi animal representativo es el **mapache**: curioso, adaptable y siempre explorando cosas nuevas.
+Soy **Olmo** (Juan Manuel Olmo Lobo), estudiante de **Desarrollo de Aplicaciones Web (DAW)**. Me enfoco en construir una base sólida en desarrollo de software, con especial atención a la escritura de código limpio y al aprendizaje continuo.
+
+Trabajo principalmente con **Java, JavaScript, PHP, HTML y CSS**, y sigo ampliando mis conocimientos en nuevas tecnologías y herramientas. Entre mis áreas de interés se encuentra el **desarrollo de videojuegos**, un campo que exploro con curiosidad y constancia como parte de mi crecimiento profesional.
+
+Actualmente también estoy mejorando mi nivel de inglés.
 
 </td>
-<td width="45%" valign="top">
+<td width="50%" valign="top">
 
-### 🇬🇧 English
+### English
 
-- 🎓 I'm **Olmo** (Juan Manuel Olmo Lobo), a **Web Application Development (DAW)** student.
-- 🎮 I'm passionate about **game development**, and I want to build my future career in that field.
-- 💻 I mainly work with **Java, JavaScript, PHP, HTML, and CSS**, and I keep learning new technologies.
-- 🌱 I'm currently improving my development skills and also my **English**, which I'm still learning.
-- 🦝 My spirit animal is the **raccoon**: curious, adaptable, and always exploring new things.
+I am **Olmo** (Juan Manuel Olmo Lobo), a **Web Application Development (DAW)** student. I focus on building a solid foundation in software development, with attention to clean code and continuous learning.
+
+I mainly work with **Java, JavaScript, PHP, HTML, and CSS**, and I continue expanding my knowledge of new technologies and tools. Among my areas of interest is **game development**, a field I explore with curiosity and dedication as part of my professional growth.
+
+I am also currently improving my English.
 
 </td>
 </tr>
@@ -48,55 +48,44 @@
 
 ---
 
-## 🎯 Objetivo | Goal
-
-<div align="center">
-
-> 🇪🇸 **Mi meta:** Convertirme en desarrollador de videojuegos, creando experiencias divertidas, creativas y memorables.  
-> 🇬🇧 **My goal:** Become a game developer, creating fun, creative, and memorable experiences.
-
-</div>
-
----
-
-## 🛠️ Tecnologías | Tech Stack
+## Tecnologías | Tech Stack
 
 <div align="center">
 
 ### Lenguajes | Languages
+
 ![Java](https://img.shields.io/badge/Java-7B2CBF?style=for-the-badge&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-1a1b27?style=for-the-badge&logo=javascript&logoColor=39D353)
 ![PHP](https://img.shields.io/badge/PHP-7B2CBF?style=for-the-badge&logo=php&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-1a1b27?style=for-the-badge&logo=html5&logoColor=39D353)
 ![CSS3](https://img.shields.io/badge/CSS3-7B2CBF?style=for-the-badge&logo=css3&logoColor=white)
 
-### Herramientas y aprendizaje | Tools & Learning
+### Herramientas | Tools
+
 ![Git](https://img.shields.io/badge/Git-1a1b27?style=for-the-badge&logo=git&logoColor=39D353)
 ![GitHub](https://img.shields.io/badge/GitHub-7B2CBF?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-1a1b27?style=for-the-badge&logo=visualstudiocode&logoColor=39D353)
-![Game Dev](https://img.shields.io/badge/Game%20Dev-7B2CBF?style=for-the-badge&logo=godotengine&logoColor=white)
-![Always Learning](https://img.shields.io/badge/Always%20Learning-1a1b27?style=for-the-badge&logo=bookstack&logoColor=39D353)
 
 </div>
 
 ---
 
-## 🎮 Rumbo al Game Dev | Game Dev Journey
+## Áreas de interés | Areas of Interest
 
 <div align="center">
 
-| 🇪🇸 En lo que quiero crecer | 🇬🇧 What I want to grow in |
+| Español | English |
 |---|---|
-| 🧩 Lógica de programación y diseño de mecánicas | 🧩 Programming logic and game mechanics design |
-| 🕹️ Motores y herramientas para videojuegos | 🕹️ Game engines and game development tools |
-| 🎨 Creatividad, arte y experiencia de jugador | 🎨 Creativity, art, and player experience |
-| 🌍 Inglés técnico para documentación y comunidad | 🌍 Technical English for documentation and community |
+| Desarrollo de aplicaciones web | Web application development |
+| Lógica de programación y buenas prácticas | Programming logic and best practices |
+| Fundamentos de desarrollo de videojuegos | Game development fundamentals |
+| Mejora continua del inglés técnico | Continuous improvement of technical English |
 
 </div>
 
 ---
 
-## 📌 Proyectos destacados | Featured Projects
+## Proyectos destacados | Featured Projects
 
 <div align="center">
 
@@ -109,12 +98,12 @@
 
 </div>
 
-> 🇪🇸 *Estos repos reflejan mi camino de aprendizaje en DAW. Iré añadiendo más proyectos, especialmente relacionados con videojuegos.*  
-> 🇬🇧 *These repos reflect my learning journey in web development. I'll keep adding more projects, especially game-dev related ones.*
+> *Estos repositorios reflejan mi proceso de aprendizaje en DAW. Iré incorporando nuevos proyectos a medida que avance en mi formación.*  
+> *These repositories reflect my learning process in web application development. I will add new projects as I continue developing my skills.*
 
 ---
 
-## 📊 Estadísticas de GitHub | GitHub Stats
+## Estadísticas de GitHub | GitHub Stats
 
 <div align="center">
 
@@ -129,23 +118,18 @@
 
 ---
 
-## 🤝 Conecta conmigo | Connect with Me
+## Contacto | Contact
 
 <div align="center">
 
 <a href="https://github.com/JuanManuelOlmoLobo">
-  <img src="https://img.shields.io/badge/GitHub-JuanManuelOlmoLobo-7B2CBF?style=for-the-badge&logo=github&logoColor=white&labelColor=1a1b27" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/GitHub-JuanManuelOlmoLobo-7B2CBF?style=for-the-badge&logo=github&logoColor=white&labelColor=1a1b27" alt="GitHub Profile"/>
 </a>
-
-<br/><br/>
-
-🇪🇸 *Abierto a aprender, colaborar y crecer como desarrollador.*  
-🇬🇧 *Open to learning, collaborating, and growing as a developer.*
 
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:39D353,50:9D4EDD,100:7B2CBF&height=120&section=footer" width="100%" alt="Footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:39D353,50:9D4EDD,100:7B2CBF&height=110&section=footer" width="100%" alt="Footer"/>
 </div>
